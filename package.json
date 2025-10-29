@@ -1,0 +1,37 @@
+{
+  "name": "softalleys-utilities-mcp",
+  "version": "1.0.0",
+  "description": "MCP server providing utility tools for UUID, ULID, time, and random string generation",
+  "type": "module",
+  "bin": {
+    "softalleys-utilities-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "uuid",
+    "ulid",
+    "utilities",
+    "random"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "uuid": "^11.0.3",
+    "ulidx": "^2.4.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.7.2"
+  },
+  "files": [
+    "build"
+  ]
+}
